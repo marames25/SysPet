@@ -1,0 +1,33 @@
+# Logs and generated data
+data/logs/*
+data/reports/*
+!data/logs/.gitkeep
+!data/reports/.gitkeep
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
