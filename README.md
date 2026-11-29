@@ -90,12 +90,5 @@ cd SysPet
 
 *Setup and execution instructions will be added as the project components are implemented.*
 
-## Project Status
 
-<ins>In Development</ins>
 
-The project is currently being developed component by component, starting with system metrics collection.
-
-## License
-
-This project is developed for educational purposes as part of an Operating Systems course project.
